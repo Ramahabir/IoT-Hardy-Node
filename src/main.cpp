@@ -30,11 +30,11 @@
 #include <DHT.h>
 
 // ── Configuration ──────────────────────────────────────────────────────────────
-#define NODE_ID          1        // Unique per node: 1, 2, 3 …
-#define DHT_PIN          4
+#define NODE_ID          3        // Unique per node: 1, 2, 3 …
+#define DHT_PIN          18
 #define DHT_TYPE         DHT22
-#define SOIL_PIN         34       // Must be ADC1 pin (GPIO 32-39)
-#define SEND_INTERVAL_MS 5000
+#define SOIL_PIN         36       // Must be ADC1 pin (GPIO 32-39)
+#define SEND_INTERVAL_MS 500      // 500 ms
 
 // Company ID embedded in manufacturer data (2 bytes, little-endian)
 // 0xFFFF is the "test / not registered" company ID — fine for local use
